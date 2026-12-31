@@ -1009,7 +1009,7 @@ function renderSettings(){
         '<div class="note"><strong>Nunca guarde CVV nem número completo de cartão bancário.</strong> Nos cartões digitais, guarde só o nome, a categoria, a validade e o link/QR. Dados de cartão de banco não entram aqui.</div>'+
         '<p style="margin:14px 0 0">Login administrativo, autenticação em dois fatores (2FA) e armazenamento na nuvem são a <strong>próxima etapa</strong> do projeto, quando o painel sair do protótipo e for publicado com backend e banco de dados.</p></div>'+
       '<div class="card"><h3>Onde os dados ficam neste protótipo</h3><p class="hint">Para você testar sem risco.</p>'+
-        '<p style="margin:0">Este painel está <strong>ligado à nuvem</strong> (Supabase novo do CONTROL HUB, separado da IMR). Com login de administrador, clientes, aplicativos, cartões, sites, financeiro e histórico de bloqueios são salvos nas tabelas da nuvem. Cada item de cliente tem uma <strong>chave de controle</strong> (mostrada no card do item): é ela que o app/cartão/site do cliente consulta ao abrir; desligar o item no interruptor bloqueia o acesso dele. Sem internet, ele usa a cópia local deste navegador e sincroniza depois. Use <strong>Exportar backup</strong> para guardar uma cópia extra.</p></div>'+
+        '<p style="margin:0">Este painel está <strong>ligado à nuvem</strong> (Supabase novo do CONTROL HUB, separado do Control Hub). Com login de administrador, clientes, aplicativos, cartões, sites, financeiro e histórico de bloqueios são salvos nas tabelas da nuvem. Cada item de cliente tem uma <strong>chave de controle</strong> (mostrada no card do item): é ela que o app/cartão/site do cliente consulta ao abrir; desligar o item no interruptor bloqueia o acesso dele. Sem internet, ele usa a cópia local deste navegador e sincroniza depois. Use <strong>Exportar backup</strong> para guardar uma cópia extra.</p></div>'+
     "</div>";
   $("#saveAdmin").addEventListener("click",function(){
     state.admin.name=$("#admName").value.trim()||"Administrador";
@@ -1137,7 +1137,7 @@ function openTxForm(id,presetType){
 
 
 /* ================= nuvem Supabase (v26) =================
-   Projeto novo do CONTROL HUB, separado da IMR. A chave publishable é
+   Projeto novo do CONTROL HUB, separado do Control Hub. A chave publishable é
    própria para o navegador; quem protege os dados é o RLS (só o
    administrador autenticado acessa as tabelas). */
 var SB_URL="https://yfessbzalavjdyrvfwmp.supabase.co";
